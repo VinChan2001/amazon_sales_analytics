@@ -1,0 +1,10 @@
+DATA CLEANING REPORT
+================================================================================
+
+Original records: 1465
+Cleaned records: 1361
+Records removed: 104
+
+Average Price: ₹3289.12
+Average Discount: 46.9%
+Average Rating: 4.09/5

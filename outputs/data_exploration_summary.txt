@@ -1,0 +1,28 @@
+AMAZON DATASET EXPLORATION SUMMARY
+================================================================================
+
+Shape: (1465, 16)
+Columns: product_id, product_name, category, discounted_price, actual_price, discount_percentage, rating, rating_count, about_product, user_id, user_name, review_id, review_title, review_content, img_link, product_link
+
+Data Types:
+product_id             object
+product_name           object
+category               object
+discounted_price       object
+actual_price           object
+discount_percentage    object
+rating                 object
+rating_count           object
+about_product          object
+user_id                object
+user_name              object
+review_id              object
+review_title           object
+review_content         object
+img_link               object
+product_link           object
+dtype: object
+
+Missing Values:
+              Missing Count  Percentage
+rating_count              2    0.136519
